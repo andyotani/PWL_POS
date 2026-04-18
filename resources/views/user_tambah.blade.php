@@ -15,7 +15,7 @@
         <br>
         <label>Level ID</label>
         <input type="number" name="level_id" placeholder="Masukan Level ID">
-        <br>
+        <br><br>
         <input type="submit" class="btn btn-success" value="simpan">
     </form>
 </body>
